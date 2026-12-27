@@ -17,5 +17,5 @@ depends: [ids of other features]
 ## Acceptance checks
 ```
 
-- `status` is `idea`, `ready`, `blocked`, `done` or `dropped`. A person decides when a feature is ready.
+- `status` is `idea`, `ready`, `building`, `review`, `blocked`, `done` or `dropped`. In `review` it works and waits for a person. A person decides when a feature is ready, and when it is done.
 - An agent takes a feature that is `ready` and whose `depends` are done. It claims it by creating the branch `feature/<id>` on GitHub first. If the branch exists, the feature is taken.
