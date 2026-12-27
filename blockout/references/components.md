@@ -1,0 +1,711 @@
+# Component names
+
+Use these names exactly as the `type` of a service. The words after the dash are search terms that help you find the right one; they are not valid types. When nothing fits, leave `type` out and give the box an `icon` and a `tint` (see the end of this file).
+
+## Compute
+
+- **App Service** — web app, webapp, app
+- **Function App** — func, functions, azure functions, lambda, serverless
+- **Container Apps** — aca, container app
+- **AKS** — kubernetes, k8s, cluster
+- **Virtual Machine** — vm, server
+- **VM Scale Set** — vmss, scale set
+- **Container Registry** — acr, registry
+- **Static Web App** — swa, spa, frontend
+- **Container Instance** — aci
+- **Batch** — hpc, batch job
+- **Microservice** — service, api service, backend
+- **Scheduler** — cron, timer, job
+- **Azure Arc** — arc, hybrid
+- **Maintenance Configuration** — azure compute
+- **Host Pools** — azure compute
+- **Application Group** — azure compute
+- **Workspaces** — azure compute
+- **Disk Encryption Sets** — azure compute
+- **Automanaged VM** — azure compute
+- **Managed Service Fabric** — azure compute
+- **Image Templates** — azure compute
+- **Restore Points** — azure compute
+- **Restore Points Collections** — azure compute
+- **Azure Compute Galleries** — azure compute
+- **Stage Maps** — azure compute
+- **Scheduled Actions** — azure compute
+- **Compute Fleet** — azure compute
+- **AKS Automatic** — azure compute
+- **Azure Linux** — azure compute
+- **Mesh Applications** — azure compute
+- **Availability Sets** — azure compute
+- **Disks Snapshots** — azure compute
+- **OS Images (Classic)** — azure compute
+- **Virtual Machines (Classic)** — azure compute
+- **Cloud Services (Classic)** — azure compute
+- **Disks** — azure compute
+- **Images** — azure compute
+- **Service Fabric Clusters** — azure compute
+- **Image Definitions** — azure compute
+- **Image Versions** — azure compute
+- **Shared Image Galleries** — azure compute
+- **Host Groups** — azure compute
+- **Hosts** — azure compute
+- **Azure Spring Apps** — azure compute
+- **App Service Plans** — azure app services
+- **App Service Certificates** — azure app services
+- **App Service Domains** — azure app services
+- **App Service Environments** — azure app services
+- **Service Groups** — azure containers
+- **AKS Network Policy** — azure containers
+- **Azure Red Hat OpenShift** — azure containers
+- **Kubernetes Hub** — azure containers
+- **Azure Container Storage** — azure containers
+- **API Center** — azure web
+- **App Space** — azure web
+- **App Space Component** — azure web
+- **Azure Media Service** — azure web
+
+## Network
+
+- **Front Door** — afd, cdn, edge
+- **Application Gateway** — app gw, agw, waf, appgw
+- **Load Balancer** — lb
+- **API Management** — apim, api gateway, gateway
+- **Firewall** — fw, azure firewall
+- **VPN Gateway** — vpn
+- **ExpressRoute** — er, express route
+- **DNS** — dns zone, private dns
+- **Private Endpoint** — pe, private link
+- **NAT Gateway** — nat
+- **Bastion** — jump host
+- **CDN** — content delivery
+- **Virtual WAN** — vwan, hub
+- **Hub VNet** — hub, hub network, connectivity
+- **DDoS Protection** — ddos
+- **Web Application Firewall** — waf policy
+- **API** — rest, graphql, endpoint
+- **Azure Firewall Manager** — azure networking
+- **Azure Firewall Policy** — azure networking
+- **Private Link** — azure networking
+- **IP Groups** — azure networking
+- **Virtual WAN Hub** — azure networking
+- **Private Link Service** — azure networking
+- **Resource Management Private Link** — azure networking
+- **Private Link Services** — azure networking
+- **Load Balancer Hub** — azure networking
+- **Virtual Router** — azure networking
+- **Connected Cache** — azure networking
+- **Spot VMSS** — azure networking
+- **Spot VM** — azure networking
+- **Subnet** — azure networking
+- **DNS Private Resolver** — azure networking
+- **Edge Actions** — azure networking
+- **Azure Communications Gateway** — azure networking
+- **Application Gateway Containers** — azure networking
+- **DNS Security Policy** — azure networking
+- **VNet Appliance** — azure networking
+- **DNS Multistack** — azure networking
+- **ATM Multistack** — azure networking
+- **IP Address manager** — azure networking
+- **Network Foundation Hub** — azure networking
+- **Network Security Hub** — azure networking
+- **VPNClientWindows** — azure networking
+- **Traffic Manager Profiles** — azure networking
+- **Network Watcher** — azure networking
+- **Network Security Groups** — azure networking
+- **Public IP Addresses (Classic)** — azure networking
+- **Public IP Addresses** — azure networking
+- **On Premises Data Gateways** — azure networking
+- **Route Filters** — azure networking
+- **Virtual Networks (Classic)** — azure networking
+- **Local Network Gateways** — azure networking
+- **Network Interfaces** — azure networking
+- **Connections** — azure networking
+- **Route Tables** — azure networking
+- **Service Endpoint Policies** — azure networking
+- **Proximity Placement Groups** — azure networking
+- **Reserved IP Addresses (Classic)** — azure networking
+- **Public IP Prefixes** — azure networking
+
+## Data
+
+- **SQL Database** — sql, azure sql, mssql, database, db
+- **Cosmos DB** — cosmos, nosql, document db
+- **PostgreSQL** — postgres, pg
+- **Redis Cache** — redis, cache
+- **Storage Account** — blob, storage, files
+- **Data Lake** — adls, lake
+- **Databricks** — dbx, spark
+- **Fabric** — microsoft fabric, fabric workspace
+- **Data Factory** — adf, etl, pipeline
+- **Database** — generic db, rdbms
+- **MySQL** — mariadb
+- **SQL Managed Instance** — sql mi, mi
+- **Synapse** — dwh, warehouse, data warehouse
+- **Stream Analytics** — asa, streaming
+- **Purview** — catalog, governance, data catalog
+- **Power BI** — pbi, reports, dashboard
+- **Snowflake** — snow
+- **Backup** — recovery vault, site recovery, asr, dr
+- **Lakehouse** — fabric lakehouse, delta lake
+- **Fabric Warehouse** — fabric dw, fabric data warehouse
+- **OneLake** — one lake
+- **Fabric Notebook** — notebook, spark notebook
+- **SQL Data Warehouses** — azure databases
+- **Azure SQL** — azure databases
+- **SSIS Lift And Shift IR** — azure databases
+- **Azure SQL Edge** — azure databases
+- **Azure Database PostgreSQL Server Group** — azure databases
+- **Oracle Database** — azure databases
+- **SQL Database Fleet Manager** — azure databases
+- **Azure DocumentDB** — azure databases
+- **Azure Managed Redis** — azure databases
+- **Azure Database MariaDB Server** — azure databases
+- **Azure SQL VM** — azure databases
+- **Virtual Clusters** — azure databases
+- **Elastic Job Agents** — azure databases
+- **SQL Server** — azure databases
+- **Azure Database Migration Services** — azure databases
+- **SQL Elastic Pools** — azure databases
+- **Managed Database** — azure databases
+- **Instance Pools** — azure databases
+- **Azure Data Explorer Clusters** — azure databases
+- **SQL Server Registries** — azure databases
+- **Azure Databox Gateway** — azure storage
+- **Azure HCP Cache** — azure storage
+- **Data Virtualization** — azure storage
+- **Storage Hubs** — azure storage
+- **Storage Actions** — azure storage
+- **Managed File Shares** — azure storage
+- **Storage Accounts (Classic)** — azure storage
+- **StorSimple Device Managers** — azure storage
+- **Storage Explorer** — azure storage
+- **StorSimple Data Managers** — azure storage
+- **Storage Sync Services** — azure storage
+- **Data Box** — azure storage
+- **Azure NetApp Files** — azure storage
+- **Data Share Invitations** — azure storage
+- **Data Shares** — azure storage
+- **Import Export Jobs** — azure storage
+- **Azure Fileshares** — azure storage
+- **Endpoint Analytics** — azure analytics
+- **Azure Workbooks** — azure analytics
+- **Power BI Embedded** — azure analytics
+- **HD Insight Clusters** — azure analytics
+- **Data Lake Analytics** — azure analytics
+- **Analysis Services** — azure analytics
+- **Event Hub Clusters** — azure analytics
+- **Data Lake Store Gen1** — azure analytics
+
+## Integration
+
+- **Service Bus** — sb, queue, topic, messaging
+- **Event Hubs** — eh, kafka, event hub
+- **Event Grid** — eg, events
+- **Logic App** — logic, workflow
+- **Queue** — message queue, storage queue, sqs
+- **Kafka** — confluent, event streaming
+- **IoT Hub** — iot, devices
+- **SignalR** — websocket, realtime, web pubsub
+- **Notification Hub** — push, notifications, email, sms, communication services
+- **Power Automate** — flow, power platform
+- **Eventstream** — fabric eventstream, real-time intelligence
+- **Integration Service Environments** — azure integration
+- **Partner Topic** — azure integration
+- **System Topic** — azure integration
+- **Partner Registration** — azure integration
+- **Partner Namespace** — azure integration
+- **Pub Sub** — azure integration
+- **Logic Apps Template** — azure integration
+- **Power Platform** — azure integration
+- **Integration Environments** — azure integration
+- **Business Process Tracking** — azure integration
+- **API Connections** — azure integration
+- **Relays** — azure integration
+- **Azure API for FHIR** — azure integration
+- **Software as a Service** — azure integration
+- **Event Grid Domains** — azure integration
+- **Azure Data Catalog** — azure integration
+- **Integration Accounts** — azure integration
+- **SendGrid Accounts** — azure integration
+- **Event Grid Subscriptions** — azure integration
+- **Logic Apps Custom Connector** — azure integration
+- **Digital Twins** — azure iot
+- **Industrial IoT** — azure iot
+- **Azure Stack HCI Sizer** — azure iot
+- **Stack HCI Premium** — azure iot
+- **Azure IoT Operations** — azure iot
+- **Hybrid Connectivity Hub** — azure iot
+- **Notification Hub Namespaces** — azure iot
+- **Time Series Insights Environments** — azure iot
+- **IoT Central Applications** — azure iot
+- **Azure Maps Accounts** — azure iot
+- **IoT Edge** — azure iot
+- **Time Series Insights Event Sources** — azure iot
+- **Time Series Insights Access Policies** — azure iot
+- **Time Series Data Sets** — azure iot
+- **Windows10 Core Services** — azure iot
+- **Device Provisioning Services** — azure iot
+- **Blockchain Applications** — azure blockchain
+- **Outbound Connection** — azure blockchain
+- **Azure Blockchain Service** — azure blockchain
+- **Azure Token Service** — azure blockchain
+- **ABS Member** — azure blockchain
+- **Consortium** — azure blockchain
+
+## Security
+
+- **Key Vault** — kv, secrets, vault
+- **Entra ID** — aad, identity, idp, azure ad
+- **Managed Identity** — mi, msi
+- **Defender for Cloud** — defender
+- **Sentinel** — siem
+- **App Configuration** — app config, feature flags, settings
+- **Azure Policy** — policy, governance, compliance
+- **Conditional Access** — ca, mfa, zero trust
+- **Certificate** — cert, tls, ssl
+- **Detonation** — azure security
+- **Microsoft Defender for IoT** — azure security
+- **Microsoft Defender EASM** — azure security
+- **Identity Secure Score** — azure security
+- **Entra Identity Risky Signins** — azure security
+- **Entra Identity Risky Users** — azure security
+- **Multifactor Authentication** — azure security
+- **Azure Information Protection** — azure security
+- **Application Security Groups** — azure security
+- **User Settings** — azure security
+- **ExtendedSecurityUpdates** — azure security
+- **Security** — azure identity
+- **Administrative Units** — azure identity
+- **Multi Tenancy** — azure identity
+- **Verifiable Credentials** — azure identity
+- **Entra Privleged Identity Management** — azure identity
+- **API Proxy** — azure identity
+- **Tenant Properties** — azure identity
+- **Entra Identity Custom Roles** — azure identity
+- **Entra Identity Licenses** — azure identity
+- **Entra Connect** — azure identity
+- **Entra Verified ID** — azure identity
+- **Verification As A Service** — azure identity
+- **Multi Factor Authentication** — azure identity
+- **Entra Global Secure Access** — azure identity
+- **External Identities** — azure identity
+- **Entra Private Access** — azure identity
+- **Entra Internet Access** — azure identity
+- **External id** — azure identity
+- **External id modified** — azure identity
+- **Entra Connect Sync** — azure identity
+- **User Subscriptions** — azure identity
+- **Entra Domain Services** — azure identity
+- **Groups** — azure identity
+- **Active Directory Connect Health** — azure identity
+- **Enterprise Applications** — azure identity
+- **Managed Identities** — azure identity
+- **Azure AD B2C** — azure identity
+- **Entra ID Protection** — azure identity
+- **App Registrations** — azure identity
+- **Identity Governance** — azure identity
+- **Entra Identity Roles and Administrators** — azure identity
+- **Device Security Apple** — azure intune
+- **Device Security Google** — azure intune
+- **Device Security Windows** — azure intune
+- **Engage Center Connect** — azure intune
+- **Intune** — azure intune
+- **EBooks** — azure intune
+- **Client Apps** — azure intune
+- **Devices** — azure intune
+- **Device Compliance** — azure intune
+- **Software Updates** — azure intune
+- **Security Baselines** — azure intune
+- **Device Enrollment** — azure intune
+- **Device Configuration** — azure intune
+- **Exchange Access** — azure intune
+- **Tenant Status** — azure intune
+- **Mindaro** — azure intune
+
+## AI
+
+- **Azure OpenAI** — aoai, openai, llm, gpt
+- **AI Search** — search, cognitive search, vector
+- **AI Foundry** — foundry, agents
+- **Machine Learning** — aml, ml
+- **AI Gateway** — ai gw, llm gateway, model gateway, genai gateway, apim ai
+- **AI Agent** — agent, assistant, copilot agent
+- **Agent Orchestrator** — orchestrator, multi-agent, supervisor, agent framework, semantic kernel, langgraph
+- **MCP Server** — mcp, tools server, model context protocol
+- **Tool / Function** — tool, function call, plugin, skill, action
+- **LLM** — model, foundation model, gpt, claude, chat model
+- **Model Router** — router, model routing, fallback
+- **Embedding Model** — embeddings, embed
+- **Vector Database** — vector db, vector store, pinecone, qdrant, pgvector
+- **Knowledge Base** — rag, knowledge, grounding, index, documents
+- **Agent Memory** — memory, conversation state, thread store
+- **Prompt Library** — prompts, prompt store, templates
+- **Guardrails** — content safety, filter, moderation, safety, prompt shield
+- **Evaluation** — evals, eval, quality, testing, red team
+- **AI Observability** — tracing, llm monitoring, token usage, telemetry
+- **Document Intelligence** — ocr, form recognizer, doc intel
+- **Speech** — speech to text, tts, stt, voice
+- **Copilot Studio** — copilot, pva, power virtual agents
+- **Chat UI** — chat, chatbot, frontend chat, conversation
+- **Human Approval** — human in the loop, hitl, review, approval
+- **Fine-tuning** — training, finetune, fine tune
+- **Batch AI** — azure ai + machine learning
+- **Machine Learning Studio (Classic) Web Services** — azure ai + machine learning
+- **Genomics** — azure ai + machine learning
+- **Computer Vision** — azure ai + machine learning
+- **Custom Vision** — azure ai + machine learning
+- **Face APIs** — azure ai + machine learning
+- **Content Moderators** — azure ai + machine learning
+- **Personalizers** — azure ai + machine learning
+- **QnA Makers** — azure ai + machine learning
+- **Translator Text** — azure ai + machine learning
+- **Language Understanding** — azure ai + machine learning
+- **Immersive Readers** — azure ai + machine learning
+- **Anomaly Detector** — azure ai + machine learning
+- **Azure Experimentation Studio** — azure ai + machine learning
+- **Azure Object Understanding** — azure ai + machine learning
+- **Metrics Advisor** — azure ai + machine learning
+- **Azure Applied AI Services** — azure ai + machine learning
+- **Language** — azure ai + machine learning
+- **FRD QA** — azure ai + machine learning
+- **Cognitive Services Decisions** — azure ai + machine learning
+- **Serverless Search** — azure ai + machine learning
+- **Bonsai** — azure ai + machine learning
+- **Content Safety** — azure ai + machine learning
+- **AI Studio** — azure ai + machine learning
+- **Foundry Application** — azure ai + machine learning
+- **Foundry Project** — azure ai + machine learning
+- **Planetary Computer Pro** — azure ai + machine learning
+- **Azure AI Foundry IQ** — azure ai + machine learning
+- **Azure Machine Learning** — azure ai + machine learning
+- **Foundry Agent Service** — azure ai + machine learning
+- **Foundry Control Plane** — azure ai + machine learning
+- **Foundry Labs** — azure ai + machine learning
+- **Foundry Local** — azure ai + machine learning
+- **Foundry Models** — azure ai + machine learning
+- **Cognitive Services** — azure ai + machine learning
+- **Bot Services** — azure ai + machine learning
+- **Machine Learning Studio Workspaces** — azure ai + machine learning
+- **Machine Learning Studio Web Service Plans** — azure ai + machine learning
+
+## Operations
+
+- **Azure Monitor** — monitor, metrics, alerts
+- **Log Analytics** — law, logs
+- **Application Insights** — appi, app insights, apm
+- **CI/CD Pipeline** — devops, github actions, pipeline, cicd
+- **GitHub** — repo, git, source control
+- **Terraform** — iac, opentofu, bicep, infrastructure as code
+- **Cost Management** — finops, cost, budget
+- **Dashboard** — grafana, workbook
+- **Change Analysis** — azure devops
+- **CloudTest** — azure devops
+- **Load Testing** — azure devops
+- **Lab Accounts** — azure devops
+- **DevOps Starter** — azure devops
+- **Managed DevOps Pools** — azure devops
+- **Code Optimization** — azure devops
+- **Workspace Gateway** — azure devops
+- **DevTest Labs** — azure devops
+- **Lab Services** — azure devops
+- **Activity Log** — azure monitor
+- **Diagnostics Settings** — azure monitor
+- **Metrics** — azure monitor
+- **Azure Monitors for SAP Solutions** — azure monitor
+- **Auto Scale** — azure monitor
+- **Alerts** — azure management + governance
+- **Advisor** — azure management + governance
+- **Cost Management and Billing** — azure management + governance
+- **Blueprints** — azure management + governance
+- **Scheduler Job Collections** — azure management + governance
+- **Compliance** — azure management + governance
+- **Solutions** — azure management + governance
+- **Automation Accounts** — azure management + governance
+- **Operation Log (Classic)** — azure management + governance
+- **Service Providers** — azure management + governance
+- **Education** — azure management + governance
+- **Service Catalog MAD** — azure management + governance
+- **Intune Trends** — azure management + governance
+- **Azure Lighthouse** — azure management + governance
+- **Universal Print** — azure management + governance
+- **Arc Machines** — azure management + governance
+- **Service Group Relationships** — azure management + governance
+- **Resources Provider** — azure management + governance
+- **User Privacy** — azure management + governance
+- **Managed Desktop** — azure management + governance
+- **Managed Applications Center** — azure management + governance
+- **Customer Lockbox for Microsoft Azure** — azure management + governance
+- **Resource Graph Explorer** — azure management + governance
+- **MachinesAzureArc** — azure management + governance
+- **Azure App Testing** — azure developer tools
+- **Arc Kubernetes** — azure hybrid + multicloud
+- **Workload Orchestration** — azure hybrid + multicloud
+- **Azure Operator 5G Core** — azure hybrid + multicloud
+- **Azure Operator Nexus** — azure hybrid + multicloud
+- **Azure Operator Insights** — azure hybrid + multicloud
+- **Azure Operator Service Manager** — azure hybrid + multicloud
+- **Azure Programmable Connectivity** — azure hybrid + multicloud
+- **Azure Local** — azure hybrid + multicloud
+- **Edge Storage Accelerator** — azure hybrid + multicloud
+- **Azure Monitor Pipeline** — azure hybrid + multicloud
+- **AI at Edge** — azure hybrid + multicloud
+- **Azure Migrate** — azure migrate
+
+## General
+
+- **User** — users, person, customer, client
+- **Browser** — web client
+- **Mobile App** — mobile, ios, android
+- **On-prem System** — onprem, on-prem, datacenter, legacy
+- **External System** — external, saas, 3rd party, third party, partner
+- **Internet** — public
+- **Teams** — microsoft teams, slack
+- **SharePoint** — sharepoint online, m365, onedrive
+- **SAP** — erp, s4hana
+- **Salesforce** — crm, dynamics
+- **Developer** — engineer, dev
+- **Admin** — operator, ops team
+- **Device** — iot device, sensor, edge device
+- **Preview Features** — azure general
+- **All Resources** — azure general
+- **Subscriptions** — azure general
+- **Reservations** — azure general
+- **Service Health** — azure general
+- **Information** — azure general
+- **Recent** — azure general
+- **Resource Groups** — azure general
+- **Marketplace** — azure general
+- **Templates** — azure general
+- **Quickstart Center** — azure general
+- **Management Groups** — azure general
+- **Help and Support** — azure general
+- **Tag** — azure general
+- **Free Services** — azure general
+- **Marketplace Management** — azure general
+- **Region Management** — azure general
+- **Troubleshoot** — azure general
+- **Resource Explorer** — azure general
+- **Biz Talk** — azure general
+- **Blob Block** — azure general
+- **Blob Page** — azure general
+- **Branch** — azure general
+- **Bug** — azure general
+- **Builds** — azure general
+- **Cache** — azure general
+- **Code** — azure general
+- **Commit** — azure general
+- **Controls** — azure general
+- **Controls Horizontal** — azure general
+- **Cost Alerts** — azure general
+- **Cost Analysis** — azure general
+- **Cost Budgets** — azure general
+- **Counter** — azure general
+- **Cubes** — azure general
+- **Dev Console** — azure general
+- **Download** — azure general
+- **Error** — azure general
+- **Extensions** — azure general
+- **File** — azure general
+- **Files** — azure general
+- **Folder Blank** — azure general
+- **Folder Website** — azure general
+- **FTP** — azure general
+- **Gear** — azure general
+- **Globe Error** — azure general
+- **Globe Success** — azure general
+- **Globe Warning** — azure general
+- **Guide** — azure general
+- **Heart** — azure general
+- **Image** — azure general
+- **Input Output** — azure general
+- **Journey Hub** — azure general
+- **Launch Portal** — azure general
+- **Learn** — azure general
+- **Load Test** — azure general
+- **Location** — azure general
+- **Log Streaming** — azure general
+- **Management Portal** — azure general
+- **Media File** — azure general
+- **Mobile Engagement** — azure general
+- **Power** — azure general
+- **Powershell** — azure general
+- **Power Up** — azure general
+- **Feature Previews** — azure general
+- **Process Explorer** — azure general
+- **Production Ready Database** — azure general
+- **Resource Group List** — azure general
+- **Resource Linked** — azure general
+- **Search** — azure general
+- **Server Farm** — azure general
+- **SSD** — azure general
+- **Storage Azure Files** — azure general
+- **Storage Container** — azure general
+- **Storage Queue** — azure general
+- **Table** — azure general
+- **Tags** — azure general
+- **TFS VC Repository** — azure general
+- **Toolbox** — azure general
+- **Versions** — azure general
+- **Website Power** — azure general
+- **Website Staging** — azure general
+- **Web Slots** — azure general
+- **Web Test** — azure general
+- **Workbooks** — azure general
+- **Workflow** — azure general
+- **Backlog** — azure general
+- **Media** — azure general
+- **Module** — azure general
+- **Remote Rendering** — azure mixed reality
+- **Spatial Anchor Accounts** — azure mixed reality
+- **Collaborative Service** — azure azure ecosystem
+- **Applens** — azure azure ecosystem
+- **Azure Hybrid Center** — azure azure ecosystem
+- **Keys** — azure menu
+- **Landing Zone** — azure new icons
+- **Azure Access Point** — azure new icons
+- **Microsoft Discovery** — azure new icons
+- **Azure Data Transfer** — azure new icons
+- **Agentic Web Apps** — azure new icons
+- **Resiliency** — azure new icons
+- **DDoS Custom Policy** — azure new icons
+- **Disconnected Operations** — azure new icons
+- **Azure Data Sharing** — azure new icons
+- **Azure Confidential Clean Rooms** — azure new icons
+- **ACA Sandboxes** — azure new icons
+- **Azure HorizonDB** — azure new icons
+- **Azure Encrypted Transport** — azure new icons
+- **AI Manager** — azure new icons
+- **App Service Builder** — azure new icons
+- **Azure Device Registry** — azure new icons
+- **Azure Virtual Desktop** — azure other
+- **SSH Keys** — azure other
+- **Internet Analyzer Profiles** — azure other
+- **Azure Cloud Shell** — azure other
+- **Video Analyzers** — azure other
+- **ExpressRoute Direct** — azure other
+- **Cost Export** — azure other
+- **Azure Communication Services** — azure other
+- **Peering Service** — azure other
+- **Azure Network Function Manager Functions** — azure other
+- **Log Analytics Query Pack** — azure other
+- **Azure VMware Solution** — azure other
+- **Peerings** — azure other
+- **Dashboard Hub** — azure other
+- **Azure Video Indexer** — azure other
+- **AVS VM** — azure other
+- **Arc PostgreSQL** — azure other
+- **Arc SQL Managed Instance** — azure other
+- **Arc SQL Server** — azure other
+- **Data Collection Rules** — azure other
+- **Resource Mover** — azure other
+- **Azure Chaos Studio** — azure other
+- **Network Managers** — azure other
+- **Dedicated HSM** — azure other
+- **Modular Data Center** — azure other
+- **Template Specs** — azure other
+- **Arc Data services** — azure other
+- **Azure Backup Center** — azure other
+- **Backup Vault** — azure other
+- **Device Update IoT Hub** — azure other
+- **Fiji** — azure other
+- **Azure Monitor Dashboard** — azure other
+- **SCVMM Management Servers** — azure other
+- **Cloud Services (extended support)** — azure other
+- **Azure Support Center Blue** — azure other
+- **Web App + Database** — azure other
+- **Azure HPC Workbenches** — azure other
+- **Disk Pool** — azure other
+- **Bare Metal Infrastructure** — azure other
+- **Connected Vehicle Platform** — azure other
+- **Open Supply Chain Platform** — azure other
+- **Aquila** — azure other
+- **Reserved Capacity** — azure other
+- **Custom IP Prefix** — azure other
+- **FHIR Service** — azure other
+- **MedTech Service** — azure other
+- **Managed Instance Apache Cassandra** — azure other
+- **Confidential Ledgers** — azure other
+- **Test Base** — azure other
+- **Azure Orbital** — azure other
+- **Capacity Reservation Groups** — azure other
+- **Windows Notification Services** — azure other
+- **Azure Network Function Manager** — azure other
+- **Mission Landing Zone** — azure other
+- **Mobile Networks** — azure other
+- **VM App Definitions** — azure other
+- **VM App Versions** — azure other
+- **Azure Edge Hardware Center** — azure other
+- **Resource Guard** — azure other
+- **Ceres** — azure other
+- **Azurite** — azure other
+- **Update Management Center** — azure other
+- **Community Images** — azure other
+- **VM Image Version** — azure other
+- **Savings Plans** — azure other
+- **Azure Managed Grafana** — azure other
+- **Targets Management** — azure other
+- **Storage Functions** — azure other
+- **Sonic Dash** — azure other
+- **Compliance Center** — azure other
+- **Network Security Perimeters** — azure other
+- **Azure Load Testing** — azure other
+- **Virtual Visits Builder** — azure other
+- **Azure Quotas** — azure other
+- **Container Apps Environments** — azure other
+- **App Compliance Automation** — azure other
+- **Virtual Instance for SAP** — azure other
+- **Azure Center for SAP** — azure other
+- **Azure Storage Mover** — azure other
+- **Central Service Instance For SAP** — azure other
+- **Kubernetes Fleet Manager** — azure other
+- **Express Route Traffic Collector** — azure other
+- **Database Instance For SAP** — azure other
+- **Elastic SAN** — azure other
+- **Microsoft Dev Box** — azure other
+- **Azure Deployment Environments** — azure other
+- **Azure Dev Tunnels** — azure other
+- **Prometheus** — azure other
+- **Azure Sustainability** — azure other
+- **IcM Troubleshooting** — azure other
+- **OSConfig** — azure other
+- **Azure Enclaves** — azure other
+- **AKS Istio** — azure other
+- **Defender CM Local Manager** — azure other
+- **Defender External Management** — azure other
+- **Defender Freezer Monitor** — azure other
+- **Defender Historian** — azure other
+- **Defender HMI** — azure other
+- **Defender Marquee** — azure other
+- **Defender Robot Controller** — azure other
+- **Defender Sensor** — azure other
+- **Defender Slot** — azure other
+- **Defender Web Guiding System** — azure other
+- **Defender DCS Controller** — azure other
+- **Defender Distributer Control System** — azure other
+- **Defender Engineering Station** — azure other
+- **Defender Industrial Packaging System** — azure other
+- **Defender Industrial Printer** — azure other
+- **Defender Industrial Scale System** — azure other
+- **Defender Industrial Robot** — azure other
+- **Defender Meter** — azure other
+- **Defender PLC** — azure other
+- **Defender Pneumatic Device** — azure other
+- **Defender Programable Board** — azure other
+- **Defender Relay** — azure other
+- **Defender RTU** — azure other
+- **HDI AKS Cluster** — azure other
+- **Azure Consumption Commitment** — azure other
+- **Monitor Health Models** — azure other
+- **WAC Installer** — azure other
+- **Breeze** — azure other
+- **Azure A** — azure other
+- **Edge Management** — azure other
+- **Azure Sphere** — azure other
+- **Exchange On Premises Access** — azure other
+- **WAC** — azure other
+- **Azure Attestation** — azure other
+- **RTOS** — azure other
+- **Web Jobs** — azure other
+
+## Icons and tints for boxes without a type
+
+- `icon`: server, app, bolt, box, hex, db, stack, globe, split, api, shield, key, person, mail, stream, spark, search, pulse, building, cloud, phone, wall, link, square, flow, chart, bot, plug, chat, doc, clock, bell, gate, nodes, check
+- `tint`: compute, network, data, integration, security, ai, ops, generic (the colour families used above)

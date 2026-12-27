@@ -1,0 +1,51 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1188" height="509" viewBox="-48 -95 1188 509" font-family="Arial, Helvetica, sans-serif">
+<defs><marker id="ar-compute" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2563eb"/></marker><marker id="ar-network" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#7c3aed"/></marker><marker id="ar-data" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#0f8f7e"/></marker><marker id="ar-integration" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#d9560b"/></marker><marker id="ar-security" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#cf2f2f"/></marker><marker id="ar-ai" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#b526c9"/></marker><marker id="ar-ops" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#4b5a6e"/></marker><marker id="ar-generic" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#5f5b52"/></marker><marker id="ar-edge" viewBox="0 0 10 10" refX="9" refY="5" markerWidth="7" markerHeight="7" orient="auto-start-reverse"><path d="M0 0 10 5 0 10z" fill="#2A2D33"/></marker></defs>
+<rect x="-4800" y="-2131" width="10692" height="4581" fill="#F3F1E9"/>
+<rect x="624" y="-21" width="468" height="243" rx="12" fill="#2563eb" fill-opacity="0.07" stroke="#2563eb" stroke-opacity="0.35"/>
+<text x="628" y="-30" font-size="13" font-weight="700" fill="#2563eb">Shop</text>
+<polyline points="256,162 416,162" fill="none" stroke="#2A2D33" stroke-width="1.6" marker-end="url(#ar-edge)"/>
+<polyline points="568,162 648,162" fill="none" stroke="#2A2D33" stroke-width="1.6" marker-end="url(#ar-edge)"/>
+<polyline points="800,162 916,162" fill="none" stroke="#2A2D33" stroke-width="1.6" marker-end="url(#ar-edge)"/>
+<polyline points="724,126 724,75" fill="none" stroke="#2A2D33" stroke-width="1.6" marker-end="url(#ar-edge)"/>
+<polyline points="800,39 916,39" fill="none" stroke="#2A2D33" stroke-width="1.6" stroke-dasharray="7 5" marker-end="url(#ar-edge)"/>
+<polyline points="724,198 724,294" fill="none" stroke="#2A2D33" stroke-width="1.6" marker-end="url(#ar-edge)"/>
+<text x="0" y="31" font-size="30" font-weight="700" fill="#141619">Next: customers can</text>
+<text x="0" y="66" font-size="30" font-weight="700" fill="#141619">pay by card</text>
+<rect x="104" y="126" width="152" height="72" rx="10" fill="#FFFFFF" stroke="#C4C1B6"/>
+<rect x="116" y="149" width="26" height="26" rx="7" fill="#5f5b52" fill-opacity="0.14" stroke="#5f5b52"/>
+<text x="152" y="159" font-size="13" font-weight="700" fill="#141619">Customer</text>
+<text x="152" y="175" font-size="11" fill="#59606A">User</text>
+<rect x="416" y="126" width="152" height="72" rx="10" fill="#FFFFFF" stroke="#C4C1B6"/>
+<rect x="428" y="149" width="26" height="26" rx="7" fill="#5f5b52" fill-opacity="0.14" stroke="#5f5b52"/>
+<text x="464" y="159" font-size="13" font-weight="700" fill="#141619">Web Shop</text>
+<text x="464" y="175" font-size="11" fill="#59606A">Browser</text>
+<rect x="648" y="126" width="152" height="72" rx="10" fill="#FFFFFF" stroke="#C4C1B6"/>
+<rect x="660" y="149" width="26" height="26" rx="7" fill="#7c3aed" fill-opacity="0.14" stroke="#7c3aed"/>
+<text x="696" y="159" font-size="13" font-weight="700" fill="#141619">Orders API</text>
+<text x="696" y="175" font-size="11" fill="#59606A">API</text>
+<rect x="916" y="126" width="152" height="72" rx="10" fill="#FFFFFF" stroke="#C4C1B6"/>
+<rect x="928" y="149" width="26" height="26" rx="7" fill="#0f8f7e" fill-opacity="0.14" stroke="#0f8f7e"/>
+<text x="964" y="159" font-size="13" font-weight="700" fill="#141619">Orders</text>
+<text x="964" y="175" font-size="11" fill="#59606A">Database</text>
+<rect x="648" y="3" width="152" height="72" rx="10" fill="#FFFFFF" stroke="#C4C1B6"/>
+<rect x="660" y="26" width="26" height="26" rx="7" fill="#d9560b" fill-opacity="0.14" stroke="#d9560b"/>
+<text x="696" y="36" font-size="13" font-weight="700" fill="#141619">Order Events</text>
+<text x="696" y="52" font-size="11" fill="#59606A">Queue</text>
+<rect x="916" y="3" width="152" height="72" rx="10" fill="#FFFFFF" stroke="#C4C1B6"/>
+<rect x="928" y="26" width="26" height="26" rx="7" fill="#2563eb" fill-opacity="0.14" stroke="#2563eb"/>
+<text x="964" y="43" font-size="13" font-weight="700" fill="#141619">Email Worker</text>
+<rect x="648" y="294" width="152" height="72" rx="10" fill="#FFFFFF" stroke="#C4C1B6"/>
+<rect x="660" y="317" width="26" height="26" rx="7" fill="#5f5b52" fill-opacity="0.14" stroke="#5f5b52"/>
+<text x="696" y="326" font-size="13" font-weight="700" fill="#141619">Payment</text>
+<text x="696" y="342" font-size="13" font-weight="700" fill="#141619">Provider</text>
+<rect x="586" y="153" width="43" height="18" rx="9" fill="#F3F1E9" stroke="#C4C1B6"/>
+<text x="608" y="166" font-size="11" text-anchor="middle" fill="#141619">HTTPS</text>
+<rect x="812" y="153" width="93" height="18" rx="9" fill="#F3F1E9" stroke="#C4C1B6"/>
+<text x="858" y="166" font-size="11" text-anchor="middle" fill="#141619">reads, writes</text>
+<rect x="690" y="92" width="68" height="18" rx="9" fill="#F3F1E9" stroke="#C4C1B6"/>
+<text x="724" y="104" font-size="11" text-anchor="middle" fill="#141619">publishes</text>
+<rect x="827" y="30" width="62" height="18" rx="9" fill="#F3F1E9" stroke="#C4C1B6"/>
+<text x="858" y="43" font-size="11" text-anchor="middle" fill="#141619">delivers</text>
+<rect x="696" y="237" width="55" height="18" rx="9" fill="#F3F1E9" stroke="#C4C1B6"/>
+<text x="724" y="250" font-size="11" text-anchor="middle" fill="#141619">charges</text>
+</svg>

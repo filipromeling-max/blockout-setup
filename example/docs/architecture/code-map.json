@@ -1,0 +1,24 @@
+{
+  "blocks": {
+    "customer": [],
+    "web": [
+      "web/"
+    ],
+    "orders": [
+      "orders/"
+    ],
+    "orders-db": [],
+    "queue": [],
+    "worker": [
+      "worker/"
+    ]
+  },
+  "ignore": [
+    "docs/",
+    ".github/",
+    "test/",
+    "tests/",
+    "*.md"
+  ],
+  "watch": []
+}

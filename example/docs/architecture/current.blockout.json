@@ -1,0 +1,107 @@
+{
+ "app": "blockout",
+ "version": 1,
+ "doc": {
+  "title": "current",
+  "nodes": [
+   {
+    "id": "title",
+    "kind": "headline",
+    "label": "How an order is placed",
+    "w": 360,
+    "h": 78,
+    "size": 30,
+    "x": 0,
+    "y": 0
+   },
+   {
+    "id": "customer",
+    "type": "User",
+    "label": "Customer",
+    "x": 104,
+    "y": 126
+   },
+   {
+    "id": "web",
+    "type": "Browser",
+    "label": "Web Shop",
+    "x": 416,
+    "y": 126
+   },
+   {
+    "id": "orders",
+    "type": "API",
+    "label": "Orders API",
+    "x": 648,
+    "y": 126
+   },
+   {
+    "id": "orders-db",
+    "type": "Database",
+    "label": "Orders",
+    "x": 916,
+    "y": 126
+   },
+   {
+    "id": "queue",
+    "type": "Queue",
+    "label": "Order Events",
+    "x": 648,
+    "y": 3
+   },
+   {
+    "id": "worker",
+    "label": "Email Worker",
+    "tint": "compute",
+    "x": 916,
+    "y": 3
+   }
+  ],
+  "edges": [
+   {
+    "id": "e1",
+    "a": "customer",
+    "b": "web",
+    "label": ""
+   },
+   {
+    "id": "e2",
+    "a": "web",
+    "b": "orders",
+    "label": "HTTPS"
+   },
+   {
+    "id": "e3",
+    "a": "orders",
+    "b": "orders-db",
+    "label": "reads, writes"
+   },
+   {
+    "id": "e4",
+    "a": "orders",
+    "b": "queue",
+    "label": "publishes"
+   },
+   {
+    "id": "e5",
+    "a": "queue",
+    "b": "worker",
+    "label": "delivers",
+    "line": "dashed"
+   }
+  ],
+  "groups": [
+   {
+    "id": "shop",
+    "x": 624,
+    "y": -21,
+    "w": 468,
+    "h": 243,
+    "label": "Shop",
+    "kind": "section",
+    "color": "compute"
+   }
+  ],
+  "story": []
+ }
+}
