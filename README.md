@@ -53,7 +53,7 @@ It runs on every pull request, in your own GitHub Actions. It sends nothing anyw
 - dependencies or infrastructure files change, but the drawing does not. If the architecture is the same, write `Architecture: no change, <why>` in the pull request
 - a feature is marked done, but its blocks are not in the current drawing
 
-It cannot tell whether the drawing is right, and it does not notice a new connection made only in ordinary code. A person still has to look.
+It cannot tell whether the drawing is right, and it does not notice a missing service, or a new connection made only in ordinary code. A person still has to look.
 
 To stop a failed check from being merged, make **Architecture drawing** a required check: Settings, Rules, Rulesets. In a private repository this needs GitHub Pro, Team or Enterprise.
 

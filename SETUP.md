@@ -14,7 +14,13 @@ Below, `<kit>` is `<temporary-folder>/blockout-setup/blockout`. Start a new bran
 
 ## 2. Draw what is implemented
 
-If `docs/architecture/current.blockout.json` already exists, check it against the code instead of replacing it, then go to step 3.
+If `docs/architecture/current.blockout.json` already exists, keep it and correct it. The check in step 4 does not find missing connections, so do this by reading the code:
+
+- For each block, search its code for the clients it creates and the addresses it calls. Compare that with the connectors on the block. Background jobs, sign-in, feature flags and live updates are easy to miss.
+- For each service that the code or configuration uses, see whether it has a block.
+- Edit the file as `<kit>/references/format.md` describes, keep the ids and positions, look at the picture (`blockout.py preview <drawing>`), and go to step 3.
+
+If there is no drawing yet:
 
 1. Read `<kit>/references/analysis.md` and find what really runs and connects. Draw what the code and configuration show, not what the README claims.
 2. Write a spec outside their repository, as `<kit>/references/spec.md` describes. Start from the closest shape in `patterns.md`. Take each `type` from `components.md`. Leave out `col` and `row`: the script places everything.
