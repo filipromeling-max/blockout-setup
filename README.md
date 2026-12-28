@@ -59,7 +59,7 @@ To stop a failed check from being merged, make **Architecture drawing** a requir
 
 ## See it in BLOCKOUT
 
-In [BLOCKOUT](https://blockoutdraw.com) in Chrome or Edge, click **Repo** and choose your repository's folder. BLOCKOUT only reads it.
+In [BLOCKOUT](https://blockoutdraw.com) in Chrome or Edge, click **Repo** and choose your repository's folder. BLOCKOUT shows the drawings and features, and changes a feature's file only when you save it.
 
 ## Update or remove it
 

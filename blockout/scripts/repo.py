@@ -309,6 +309,7 @@ RULES = f"""{START}
 
 - **When a change adds, removes, renames or reconnects a service**, update the current drawing in the same pull request. Keep every existing block id and position. `{KIT}/references/format.md` explains the file, and `components.md` beside it lists the names for `type`.
 - **When a service's code moves or a new folder appears**, update `{CODE_MAP}`: `blocks` lists the folders or files behind each block, `[]` means its code is not in this repository, and `ignore` lists what needs no block.
+- **When you start a feature**, set its `status` to `building` and `owner` to your name and today's date, commit only that, push it, and open a draft pull request right away. BLOCKOUT then shows that it is being built. Never take a feature that an open pull request already builds.
 - **When you finish a feature**, set its `status` to `review`, or to `done` when the person has accepted it, and copy the blocks and connectors it adds from the target drawing to the current one, with the same ids, in the same pull request.
 - **After any of these**, run `{SELF} update`, then `{SELF} check --base origin/DEFAULT_BRANCH`, and commit the results.
 - **When dependencies or infrastructure files change but the architecture does not**, put one line in the pull request description or a commit message: `Architecture: no change, <why>`. Write it only after comparing the drawing with your change.
@@ -336,7 +337,7 @@ depends: [ids of other features]
 ```
 
 - `status` is `idea`, `ready`, `building`, `review`, `blocked`, `done` or `dropped`. In `review` it works and waits for a person. A person decides when a feature is ready, and when it is done.
-- An agent takes a feature that is `ready` and whose `depends` are done. It claims it by creating the branch `feature/<id>` on GitHub first. If the branch exists, the feature is taken.
+- An agent takes a feature that is `ready` and whose `depends` are done. It claims it by creating the branch `feature/<id>` on GitHub first. If the branch exists, the feature is taken. Its first commit sets `status` to `building`, and it opens a draft pull request with it right away, so BLOCKOUT shows the work.
 """
 
 WORKFLOW = f"""# Checks that the BLOCKOUT drawings still fit the code. Written by `repo.py init`; safe to edit.
